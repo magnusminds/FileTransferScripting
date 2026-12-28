@@ -67,4 +67,4 @@ Choose a folder with **Browse**, tick the compression box if you want a ZIP uplo
 
 Built by [MagnusMinds IT Solution](https://github.com/magnusminds), a software engineering company working with .NET, Azure, AI and cloud technologies.
 
-[.NET Core development services](https://www.magnusminds.net/dot-net-core-development-services-company) · [Contact us](https://www.magnusminds.net/contact-us)
+[.NET Core development services](https://www.magnusminds.net/dot-net-core-development-services-company) · [Case studies](https://www.magnusminds.net/case-studies) · [Contact us](https://www.magnusminds.net/contact-us)
